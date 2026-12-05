@@ -1,73 +1,101 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Dashboard</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <!-- Sidebar starts -->
-    <aside class="sidebar">
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf1ff;
 
-        <!-- Logo -->
-        <div class="logo">
-            <h2>🎓 Ace Academy</h2>
-        </div>
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-        <!-- Main menu -->
-        <nav class="menu">
+    min-height: 100vh;
+    padding: 20px;
+}
 
-            <a href="#" class="active">
-                <span>▦</span>
-                Dashboard
-            </a>
+.container {
+    width: 100%;
+    max-width: 420px;
 
-            <a href="#">
-                <span>▣</span>
-                Class Schedule
-            </a>
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
 
-            <a href="#">
-                <span>▤</span>
-                Courses
-            </a>
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
 
-            <a href="#">
-                <span>▧</span>
-                Assignments
-            </a>
+h1 {
+    color: #2456a6;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
 
-            <a href="#">
-                <span>▥</span>
-                Resources
-            </a>
+.container > p {
+    color: #777;
+    margin-bottom: 25px;
+}
 
-            <a href="#">
-                <span>★</span>
-                Certificates
-            </a>
+.form-group {
+    margin-bottom: 18px;
+}
 
-        </nav>
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
 
-        <!-- Bottom menu -->
-        <div class="bottom-menu">
+input {
+    width: 100%;
+    padding: 12px;
 
-            <a href="#">
-                <span>⚙</span>
-                Settings
-            </a>
+    border: 1px solid #ccc;
+    border-radius: 8px;
 
-            <a href="#">
-                <span>⇥</span>
-                Log out
-            </a>
+    font-size: 15px;
+}
 
-        </div>
+input:focus {
+    outline: none;
+    border-color: #2456a6;
+}
 
-    </aside>
+button {
+    width: 100%;
+    padding: 13px;
 
-</body>
-</html>
+    background: #2456a6;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #153c7c;
+}
+
+.result {
+    margin-top: 25px;
+    padding: 18px;
+
+    background: #edf4ff;
+    border-radius: 10px;
+}
+
+.result h2 {
+    margin-bottom: 12px;
+    color: #2456a6;
+}
+
+.result p {
+    margin: 10px 0;
+}

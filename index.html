@@ -4,70 +4,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Dashboard</title>
+    <title>Student Grade Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Sidebar starts -->
-    <aside class="sidebar">
+    <div class="container">
 
-        <!-- Logo -->
-        <div class="logo">
-            <h2>🎓 Ace Academy</h2>
-        </div>
+        <h1>Student Grade Calculator</h1>
+         <p>Enter your subject marks below.</p>
+         <div class="form-group">
+            <label >English:</label>
+                <input type="number" id="english" placeholder="Enter marks">
+            </div>
+            <div class="form-group">
+                <label>Computer Science:</label>
+                <input type="number" id="computer" placeholder="Enter marks">
+            </div>
+            <div class="form-group">
+                <label>Mathematics:</label>
+                    <input type="number" id="math" placeholder="Enter marks">
+                    <div>
+                    <button onclick="calculateGrade()">
+                        calculate Result
+                    </button>
+                    <div class="result">
+                        <h2>Your  Result</h2>
+                        <p>Total: <span id="total">-</span></p>
+                        <p>Acerage: <span id="average">-</span></p>
+                        <p>Grade: <span id="grade">-</span></p>
+                        <p>Status: <span id="status">-</span></p>
+                    </div>
+                    </div>
 
-        <!-- Main menu -->
-        <nav class="menu">
-
-            <a href="#" class="active">
-                <span>▦</span>
-                Dashboard
-            </a>
-
-            <a href="#">
-                <span>▣</span>
-                Class Schedule
-            </a>
-
-            <a href="#">
-                <span>▤</span>
-                Courses
-            </a>
-
-            <a href="#">
-                <span>▧</span>
-                Assignments
-            </a>
-
-            <a href="#">
-                <span>▥</span>
-                Resources
-            </a>
-
-            <a href="#">
-                <span>★</span>
-                Certificates
-            </a>
-
-        </nav>
-
-        <!-- Bottom menu -->
-        <div class="bottom-menu">
-
-            <a href="#">
-                <span>⚙</span>
-                Settings
-            </a>
-
-            <a href="#">
-                <span>⇥</span>
-                Log out
-            </a>
-
-        </div>
-
-    </aside>
-
+    <script src="script.js"></script>
 </body>
 </html>
